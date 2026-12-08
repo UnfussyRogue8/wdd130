@@ -5,7 +5,7 @@ body {
     background: #F3F5F6; /* #F3F5F6 */
     margin: 0 auto;
 }
-/* Header Selectors */
+/* --------------- Header Selectors ------------------------ */
 header {
     margin: 0 auto;
     padding: 0 32px;
@@ -60,7 +60,7 @@ nav a:hover {
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-/* MAIN Selectors */
+/* ---------------------------- MAIN Selectors ---------------------------------------- */
 main {
     margin: 0 auto;
     padding: 0 24px;
