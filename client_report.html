@@ -9,6 +9,19 @@
     <link rel="stylesheet" href="styles/style.css">
     <link rel="icon" type="image/x-icon" href="images/portal_page_logo.png">
     <title>Client Report</title>
+    <style>
+        .report-widget {
+            margin-bottom: 50px;
+            background: white;
+            padding: 32px;
+            border: 1px solid #e2e8ec;
+            border-radius: 16px;
+            box-shadow: 0px 4px 16px rgba(30, 45, 55, 0.07);
+        }
+        .section-title {
+            margin-bottom: 10px;
+        }
+    </style>
 </head>
 <body>
     <header>
@@ -29,20 +42,22 @@
             <a class="nav-page" href="#">About Me</a>
         </nav>
     </header>
+
     <main>
-        <div id="client-report">
-            <h2>Client Report</h2>
+        <div id="client-report" class="report-widget">
+            <h2 class="section-title">Client Report</h2>
             <p>This is the client report.</p>
         </div>
-        <div id="lead-dev-report">
-            <h2>Lead Developer Report</h2>
+        <div id="lead-dev-report" class="report-widget">
+            <h2 class="section-title">Lead Developer Report</h2>
             <p>This is the lead dev report.</p>
         </div>
-        <div id="junior-dev-report">
-            <h2>Junior Developer Report</h2>
+        <div id="junior-dev-report" class="report-widget">
+            <h2 class="section-title">Junior Developer Report</h2>
             <p>This is the junior dev report.</p>
         </div>
     </main>
+
     <footer>
         <p>&copy; 2026 - Kieran Maciel | Web Development and Design Portfolio</p>
     </footer>
