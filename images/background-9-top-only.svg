@@ -1,0 +1,13 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<!-- Created using Krita: https://krita.org -->
+<svg xmlns="http://www.w3.org/2000/svg" 
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:krita="http://krita.org/namespaces/svg/krita"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    width="32.4pt"
+    height="64.8pt"
+    viewBox="0 0 32.4 64.8">
+<defs/>
+<path id="shape0" transform="matrix(0.072 0 0 0.072 -3.5478540839169e-18 -2.44737858264039e-15)" fill="#cfdee6" stroke-opacity="0" stroke="#000000" stroke-width="0" stroke-linecap="square" stroke-linejoin="bevel" d="M0 68L0 83.8094C10.6 83.4094 42.7 66.7 64.2 62.7C85.7 58.7 106.113 54.8598 127.613 52.5598C149.113 50.2598 171.7 49.3 193 53C214.3 56.7 235.7 61.3 257 60.2C278.3 59 299.7 52 321.2 52C342.7 52 364.3 59 385.8 62.8C407.3 66.7 428.7 67.3 439.3 67.7L450 68L450 0L439.3 0C428.7 0 407.3 0 385.8 0C364.3 0 342.7 0 321.2 0C299.7 0 278.3 0 257 0C235.7 0 214.3 0 193 0C171.7 0 150.3 0 128.8 0C107.3 0 85.7 0 64.2 0C42.7 0 21.3 0 10.7 0L0 0Z" sodipodi:nodetypes="ccccccccccccccccccccc"/><path id="shape1" transform="matrix(0.072 0 0 0.072 -0.345076683838673 3.14693866558814e-16)" fill="#8fa7b8" stroke-opacity="0" stroke="#000000" stroke-width="0" stroke-linecap="square" stroke-linejoin="bevel" d="M4.79273 49L0.622499 55.1482C11.2225 53.5482 -11.9882 59.2355 9.5118 59.4355C31.0118 59.6355 83.0214 54.6061 104.521 57.0061C126.021 59.3061 176.493 52 197.793 50.7C219.093 49.3 240.493 45.7 261.793 43C283.093 40.3 304.493 38.7 325.993 40C347.493 41.3 369.093 45.7 390.593 47.2C412.093 48.7 433.493 47.3 444.093 46.7L454.793 46L454.793 0L444.093 0C433.493 0 412.093 0 390.593 0C369.093 0 347.493 0 325.993 0C304.493 0 283.093 0 261.793 0C240.493 0 219.093 0 197.793 0C176.493 0 155.093 0 133.593 0C112.093 0 90.4927 0 68.9927 0C47.4927 0 26.0927 0 15.4927 0L4.79273 0Z" sodipodi:nodetypes="ccccccccccccccccccccc"/><path id="shape2" transform="matrix(0.072 0 0 0.072 0 0)" fill="#53738d" stroke-opacity="0" stroke="#000000" stroke-width="0" stroke-linecap="square" stroke-linejoin="bevel" d="M0 9L10.7 11.7C21.3 14.3 42.7 19.7 64.2 21.8C85.7 24 107.3 23 128.8 21.5C150.3 20 171.7 18 193 19.8C214.3 21.7 235.7 27.3 257 30C278.3 32.7 299.7 32.3 321.2 28.8C342.7 25.3 364.3 18.7 385.8 17.2C407.3 15.7 428.7 19.3 439.3 21.2L450 23L450 0L439.3 0C428.7 0 407.3 0 385.8 0C364.3 0 342.7 0 321.2 0C299.7 0 278.3 0 257 0C235.7 0 214.3 0 193 0C171.7 0 150.3 0 128.8 0C107.3 0 85.7 0 64.2 0C42.7 0 21.3 0 10.7 0L0 0Z" sodipodi:nodetypes="ccccccccccccccccccccc"/>
+</svg>
